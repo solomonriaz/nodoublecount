@@ -1,0 +1,82 @@
+[
+  {
+    "way": "central",
+    "talks": 1,
+    "error": 0.433,
+    "claimed": 0.434,
+    "inside_95": 0.96,
+    "surprise": 0.999
+  },
+  {
+    "way": "naive",
+    "talks": 1,
+    "error": 7.785,
+    "claimed": 0.185,
+    "inside_95": 0.0,
+    "surprise": 1888.43
+  },
+  {
+    "way": "naive",
+    "talks": 3,
+    "error": 16.005,
+    "claimed": 0.025,
+    "inside_95": 0.0,
+    "surprise": 717983.176
+  },
+  {
+    "way": "naive",
+    "talks": 6,
+    "error": 17.201,
+    "claimed": 0.004,
+    "inside_95": 0.0,
+    "surprise": 33784148.59
+  },
+  {
+    "way": "careful",
+    "talks": 1,
+    "error": 1.052,
+    "claimed": 1.588,
+    "inside_95": 0.989,
+    "surprise": 0.609
+  },
+  {
+    "way": "careful",
+    "talks": 3,
+    "error": 0.735,
+    "claimed": 1.31,
+    "inside_95": 0.99,
+    "surprise": 0.527
+  },
+  {
+    "way": "careful",
+    "talks": 6,
+    "error": 0.637,
+    "claimed": 1.237,
+    "inside_95": 0.99,
+    "surprise": 0.5
+  },
+  {
+    "way": "middle",
+    "talks": 1,
+    "error": 0.958,
+    "claimed": 1.366,
+    "inside_95": 0.987,
+    "surprise": 0.644
+  },
+  {
+    "way": "middle",
+    "talks": 3,
+    "error": 0.669,
+    "claimed": 1.107,
+    "inside_95": 0.991,
+    "surprise": 0.57
+  },
+  {
+    "way": "middle",
+    "talks": 6,
+    "error": 0.591,
+    "claimed": 1.056,
+    "inside_95": 0.992,
+    "surprise": 0.535
+  }
+]
